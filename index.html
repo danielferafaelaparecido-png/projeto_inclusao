@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Férias no Sítio</title>
+
+    <!-- Colocando o logo na aba da página -->
+    <link rel="stylesheet" href="./estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        /* Pequeno ajuste CSS para alinhar os novos controles no Header */
+        .accessibility-controls {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .tts-controls {
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.15);
+            padding: 5px 10px;
+            border-radius: 20px;
+        }
+        .tts-controls button {
+            background: none;
+            border: none;
+            color: inherit;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        .tts-controls select {
+            background: #fff;
+            color: #333;
+            border: none;
+            border-radius: 5px;
+            padding: 2px 5px;
+            font-size: 0.85rem;
+            cursor: pointer;
+            outline: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div vw class="enabled">
+        <div vw-access-button class="active"></div>
+        <div vw-plugin-wrapper>
+            <div vw-plugin-top class="active"></div>
+        </div>
+    </div>
+    
+    <header class="header">
+        <div class="logo">
+            <a href="#">🏡 Sítio Paraíso</a>
+        </div>
+        
+        <!-- Painel de Acessibilidade (Temas + Leitor de Voz) -->
+        <div class="accessibility-controls">
+            <!-- Botões para Clarear e Escurecer -->
+            <div class="theme-controls">
+                <button class="theme-toggle" id="themeLight" aria-label="Clarear tema (Modo Claro)">
+                    <i class="fa-solid fa-sun"></i>
+                </button>
+                <button class="theme-toggle" id="themeDark" aria-label="Escurecer tema (Modo Escuro)">
+                    <i class="fa-solid fa-moon"></i>
+                </button>
+            </div>
+
+            <!-- Controles do Leitor de Tela -->
+            <div class="tts-controls">
+                <button id="playAudioBtn" title="Ouvir texto da página" aria-label="Ouvir página">
+                    <i class="fa-solid fa-volume-high"></i>
+                </button>
+                <button id="stopAudioBtn" title="Parar leitura" aria-label="Parar leitura" style="display: none;">
+                    <i class="fa-solid fa-square"></i>
+                </button>
+                <select id="voiceGender" aria-label="Escolher gênero da voz">
+                    <option value="female">Voz Feminina</option>
+                    <option value="male">Voz Masculina</option>
+                </select>
+            </div>
+        </div>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+            <i class="fa-solid fa-bars"></i>
+        </button>
+        <nav class="nav-menu" id="navMenu">
+            <a href="#inicio">Início</a>
+            <a href="#galeria">Galeria</a>
+            <a href="#atividades">Atividades</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="slider-container" id="inicio">
+            <div class="slider">
+                <div class="slide active"><img src="../imagem/images (1).jpg" alt="Vista do Sítio 1"></div>
+                <div class="slide"><img src="/imagem/images (2).jpg" alt="Vista do Sítio 2"></div>
+                <div class="slide"><img src="/imagem/images (3).jpg" alt="Vista do Sítio 3"></div>
+                <div class="slide"><img src="/imagem/images (4).jpg" alt="Vista do Sítio 4"></div>
+                <div class="slide"><img src="/imagem/images (5).jpg" alt="Vista do Sítio 5"></div>
+                <div class="slide"><img src="/imagem/images (6).jpg" alt="Vista do Sítio 6"></div>
+                <div class="slide"><img src="/imagem/images (8).jpg" alt="Vista do Sítio 7"></div>
+                <div class="slide"><img src="/imagem/images (9).jpg" alt="Vista do Sítio 8"></div>
+            </div>
+            <button class="prev-btn" id="prevBtn" aria-label="Anterior">&#10094;</button>
+            <button class="next-btn" id="nextBtn" aria-label="Próximo">&#10095;</button>
+        </section>
+
+        <section class="cards-section" id="atividades">
+            <h2 class="section-title">Nossas Atividades</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (1).jpg" alt="Atividade 1">
+                    </div>
+                    <h3>Piscina Natural</h3>
+                    <p>Refresque-se nas águas cristalinas direto da nossa nascente.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (2).jpg" alt="Atividade 2">
+                    </div>
+                    <h3>Passeio a Cavalo</h3>
+                    <p>Explore as trilhas verdes com nossos dóceis cavalos guiados.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (3).jpg" alt="Atividade 3">
+                    </div>
+                    <h3>Trilhas Ecológicas</h3>
+                    <p>Caminhadas guiadas em meio à Mata Atlântica preservada.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (4).jpg" alt="Atividade 4">
+                    </div>
+                    <h3>Pesca Esportiva</h3>
+                    <p>Relaxe à beira do lago em uma pescaria esportiva e tranquila.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (5).jpg" alt="Atividade 5">
+                    </div>
+                    <h3>Café da Manhã Caipira</h3>
+                    <p>O melhor da culinária feita no fogão a lenha com amor.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (6).jpg" alt="Atividade 6">
+                    </div>
+                    <h3>Área de Camping</h3>
+                    <p>Durma sob as estrelas com total segurança e infraestrutura.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (7).jpg" alt="Atividade 7">
+                    </div>
+                    <h3>Parquinho Infantil</h3>
+                    <p>Espaço seguro e divertido para as crianças gastarem energia.</p>
+                </div>
+                <div class="card">
+                    <div class="card-img-wrapper">
+                        <img src="/imagem/images (8).jpg" alt="Atividade 8">
+                    </div>
+                    <h3>Luau Noturno</h3>
+                    <p>Música ao vivo ao redor da fogueira para fechar o dia.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="social-medias">
+            <a href="https://facebook.com" target="_blank" class="social-icon fb" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://instagram.com" target="_blank" class="social-icon ig" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://tiktok.com" target="_blank" class="social-icon tt" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+        </div>
+        <p class="copyright">&copy; 2026 Férias no Sítio. Todos os direitos reservados.</p>
+    </footer>
+
+    <a href="https://wa.me/5500999999999?text=Olá! Gostaria de fazer uma reserva no sítio." class="whatsapp-btn" target="_blank" aria-label="Contato via WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+    <script>
+        new window.VLibras.Widget('https://vlibras.gov.br/app');
+    </script>
+
+    <script src="script.js"></script>
+</body>
+</html>
